@@ -1,0 +1,1794 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Meat Joint | Durban Beach Restaurant</title>
+    <meta name="description" content="The Meat Joint at Durban Beach - Enjoy delicious food with stunning ocean views. Featuring braai-style meats, chicken wings, salads, and cocktails in a relaxed, lively atmosphere.">
+    <meta name="keywords" content="The Meat Joint, Durban restaurant, beach restaurant, South Beach Durban, chicken wings, seafood, cocktails, ocean view dining">
+    <meta name="author" content="The Meat Joint">
+    <meta property="og:title" content="The Meat Joint | Durban Beach Restaurant">
+    <meta property="og:description" content="Enjoy delicious food with stunning ocean views at The Meat Joint in Durban Beach.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://themeatjoint.co.za">
+    <meta property="og:image" content="https://themeatjoint.co.za/images/og-image.jpg">
+    <meta property="og:site_name" content="The Meat Joint">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="The Meat Joint | Durban Beach Restaurant">
+    <meta name="twitter:description" content="Enjoy delicious food with stunning ocean views at The Meat Joint in Durban Beach.">
+    <meta name="twitter:image" content="https://themeatjoint.co.za/images/twitter-image.jpg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --primary: #c62828;
+            --primary-dark: #8e0000;
+            --secondary: #ff9800;
+            --light: #f5f5f5;
+            --dark: #333;
+            --gray: #777;
+            --light-gray: #eee;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f9f9f9;
+            color: var(--dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            width: 100%;
+        }
+        
+        /* Header Styles - FIXED */
+        header {
+            background-color: white;
+            color: var(--primary);
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            width: 100%;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+        }
+        
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            white-space: nowrap;
+        }
+        
+        .logo span {
+            color: var(--secondary);
+        }
+        
+        .logo-subtitle {
+            font-size: 0.7rem;
+            color: var(--gray);
+            margin-top: -5px;
+            letter-spacing: 2px;
+        }
+        
+        /* Desktop Navigation - HIDDEN ON MOBILE */
+        .desktop-nav {
+            display: flex;
+        }
+        
+        .desktop-nav ul {
+            display: flex;
+            list-style: none;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+        }
+        
+        .desktop-nav ul li {
+            margin-left: 25px;
+        }
+        
+        .desktop-nav ul li a {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 600;
+            font-size: 1rem;
+            transition: color 0.3s;
+            white-space: nowrap;
+        }
+        
+        .desktop-nav ul li a:hover {
+            color: var(--secondary);
+        }
+        
+        /* Mobile Navigation Button - ONLY VISIBLE ON MOBILE */
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--primary);
+            cursor: pointer;
+            padding: 5px;
+            z-index: 1001;
+        }
+        
+        /* Mobile Navigation - HIDDEN BY DEFAULT */
+        .mobile-nav {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            background-color: white;
+            z-index: 999;
+            padding-top: 80px;
+            text-align: center;
+            overflow-y: auto;
+        }
+        
+        .mobile-nav.active {
+            display: block;
+        }
+        
+        .mobile-nav ul {
+            list-style: none;
+            padding: 20px;
+        }
+        
+        .mobile-nav ul li {
+            margin: 15px 0;
+        }
+        
+        .mobile-nav ul li a {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 600;
+            font-size: 1.3rem;
+            padding: 10px;
+            display: block;
+            transition: all 0.3s;
+        }
+        
+        .mobile-nav ul li a:hover {
+            color: var(--secondary);
+            background-color: var(--light);
+            border-radius: 5px;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+            margin-bottom: 60px;
+            min-height: 70vh;
+            display: flex;
+            align-items: center;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            line-height: 1.2;
+        }
+        
+        .hero p {
+            font-size: clamp(1rem, 2vw, 1.2rem);
+            max-width: 700px;
+            margin: 0 auto 30px;
+            opacity: 0.9;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background-color: var(--secondary);
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            border-radius: 50px;
+            transition: all 0.3s;
+            border: 2px solid var(--secondary);
+            margin-top: 20px;
+        }
+        
+        .cta-button:hover {
+            background-color: transparent;
+            color: var(--secondary);
+            transform: translateY(-3px);
+        }
+        
+        /* Section Styles */
+        section {
+            padding: 60px 0;
+            width: 100%;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(1.8rem, 4vw, 2.5rem);
+            margin-bottom: 40px;
+            color: var(--primary);
+            position: relative;
+            padding: 0 15px;
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 4px;
+            background-color: var(--secondary);
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        /* Menu Section */
+        .menu-category {
+            margin-bottom: 50px;
+        }
+        
+        .category-title {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(1.4rem, 3vw, 1.8rem);
+            color: var(--primary);
+            margin-bottom: 25px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--light-gray);
+            padding: 0 10px;
+        }
+        
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+            padding: 0 10px;
+        }
+        
+        .menu-item {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+            width: 100%;
+        }
+        
+        .menu-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+        
+        .menu-item-img {
+            height: 200px;
+            width: 100%;
+            overflow: hidden;
+        }
+        
+        .menu-item-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+        
+        .menu-item:hover .menu-item-img img {
+            transform: scale(1.05);
+        }
+        
+        .menu-item-content {
+            padding: 20px;
+        }
+        
+        .menu-item h3 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            color: var(--dark);
+            line-height: 1.3;
+        }
+        
+        .menu-item p {
+            color: var(--gray);
+            margin-bottom: 15px;
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+        
+        .price {
+            font-weight: 700;
+            font-size: 1.3rem;
+            color: var(--primary);
+        }
+        
+        /* Hours Section */
+        .hours-section {
+            background-color: var(--light);
+        }
+        
+        .hours-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            padding: 0 10px;
+        }
+        
+        .hours-card {
+            flex: 1;
+            min-width: 300px;
+            max-width: 500px;
+            background-color: white;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+        }
+        
+        .hours-list {
+            list-style: none;
+            margin-top: 20px;
+        }
+        
+        .hours-list li {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 0;
+            border-bottom: 1px solid var(--light-gray);
+        }
+        
+        .hours-list li:last-child {
+            border-bottom: none;
+        }
+        
+        .hours-list .day {
+            font-weight: 600;
+        }
+        
+        .hours-list .time {
+            color: var(--primary);
+            font-weight: 600;
+        }
+        
+        /* Gallery Section */
+        .gallery-section {
+            background-color: var(--light);
+        }
+        
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+            padding: 0 10px;
+        }
+        
+        .gallery-item {
+            border-radius: 10px;
+            overflow: hidden;
+            height: 250px;
+            position: relative;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+        
+        .gallery-item:hover {
+            transform: scale(1.03);
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .gallery-caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            padding: 10px;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+        
+        /* Location Section */
+        .location-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            align-items: center;
+            padding: 0 10px;
+        }
+        
+        .location-info {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .location-info h3 {
+            font-size: 1.6rem;
+            margin-bottom: 20px;
+            color: var(--primary);
+        }
+        
+        .contact-details {
+            list-style: none;
+            margin: 20px 0;
+        }
+        
+        .contact-details li {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 15px;
+            line-height: 1.5;
+        }
+        
+        .contact-details li i {
+            min-width: 30px;
+            color: var(--secondary);
+            font-size: 1.2rem;
+            padding-top: 3px;
+        }
+        
+        .parking-features {
+            margin-top: 25px;
+        }
+        
+        .feature {
+            display: inline-block;
+            background-color: var(--light-gray);
+            padding: 8px 15px;
+            border-radius: 20px;
+            margin-right: 10px;
+            margin-bottom: 10px;
+            font-size: 0.9rem;
+        }
+        
+        .map-placeholder {
+            flex: 1;
+            min-width: 300px;
+            height: 350px;
+            background-color: var(--light-gray);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            position: relative;
+        }
+        
+        .map-placeholder img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .map-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        
+        /* Reviews Section */
+        .reviews-section {
+            background-color: var(--light);
+        }
+        
+        .review-card {
+            background-color: white;
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            width: 100%;
+        }
+        
+        .review-header {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 20px;
+            gap: 15px;
+        }
+        
+        .reviewer {
+            display: flex;
+            align-items: center;
+            flex: 1;
+            min-width: 250px;
+        }
+        
+        .reviewer-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: var(--light-gray);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            color: var(--primary);
+            font-size: 1.5rem;
+            overflow: hidden;
+            flex-shrink: 0;
+        }
+        
+        .reviewer-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .reviewer-info h4 {
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+        }
+        
+        .reviewer-info p {
+            color: var(--gray);
+            font-size: 0.9rem;
+            line-height: 1.4;
+        }
+        
+        .review-stars {
+            color: var(--secondary);
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+        
+        .review-content p {
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+        
+        .review-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+        }
+        
+        .tag {
+            background-color: var(--light-gray);
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 0.85rem;
+        }
+        
+        .review-images {
+            display: flex;
+            gap: 10px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .review-img {
+            width: 100px;
+            height: 100px;
+            border-radius: 8px;
+            overflow: hidden;
+            cursor: pointer;
+            flex-shrink: 0;
+        }
+        
+        .review-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s;
+        }
+        
+        .review-img:hover img {
+            transform: scale(1.1);
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--primary-dark);
+            color: white;
+            padding: 50px 0 20px;
+            width: 100%;
+        }
+        
+        .footer-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 30px;
+        }
+        
+        .footer-column {
+            flex: 1;
+            min-width: 250px;
+            padding: 0 10px;
+        }
+        
+        .footer-column h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            margin-bottom: 20px;
+            color: var(--secondary);
+        }
+        
+        .footer-column ul {
+            list-style: none;
+        }
+        
+        .footer-column ul li {
+            margin-bottom: 12px;
+            line-height: 1.5;
+        }
+        
+        .footer-column ul li a {
+            color: #ddd;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-column ul li a:hover {
+            color: var(--secondary);
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .social-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+        
+        .social-links a:hover {
+            background-color: var(--secondary);
+            transform: translateY(-3px);
+        }
+        
+        .copyright {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #aaa;
+            font-size: 0.9rem;
+            width: 100%;
+        }
+        
+        /* Image Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.9);
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .modal-content {
+            max-width: 90%;
+            max-height: 90%;
+        }
+        
+        .modal-content img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+        
+        .close-modal {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            color: white;
+            font-size: 40px;
+            cursor: pointer;
+            z-index: 1001;
+        }
+        
+        /* ===== RESPONSIVE DESIGN FIXES ===== */
+        
+        /* Tablet and Mobile */
+        @media (max-width: 992px) {
+            .hero {
+                padding: 80px 20px;
+                min-height: 60vh;
+            }
+            
+            .menu-grid {
+                grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            }
+            
+            .gallery-grid {
+                grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            }
+        }
+        
+        /* Mobile */
+        @media (max-width: 768px) {
+            /* Hide desktop nav, show mobile button */
+            .desktop-nav {
+                display: none;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            /* Adjust header for mobile */
+            .header-container {
+                padding: 0 15px;
+            }
+            
+            .logo {
+                font-size: 1.6rem;
+            }
+            
+            /* Hero adjustments */
+            .hero {
+                padding: 60px 20px;
+                min-height: 50vh;
+                background-attachment: scroll;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+            
+            /* Section padding */
+            section {
+                padding: 40px 0;
+            }
+            
+            .section-title {
+                margin-bottom: 30px;
+            }
+            
+            /* Menu grid single column on mobile */
+            .menu-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            /* Gallery single column on mobile */
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .gallery-item {
+                height: 200px;
+            }
+            
+            /* Hours cards stack */
+            .hours-card {
+                min-width: 100%;
+            }
+            
+            /* Location container stack */
+            .location-container {
+                flex-direction: column;
+            }
+            
+            .location-info, .map-placeholder {
+                width: 100%;
+                min-width: 100%;
+            }
+            
+            /* Review header stack */
+            .review-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            
+            .reviewer {
+                width: 100%;
+            }
+            
+            .review-stars {
+                align-self: flex-start;
+            }
+            
+            /* Footer columns stack */
+            .footer-column {
+                min-width: 100%;
+                margin-bottom: 20px;
+            }
+            
+            /* Fix image sizes */
+            .menu-item-img, .gallery-item {
+                height: 180px;
+            }
+            
+            .review-img {
+                width: 80px;
+                height: 80px;
+            }
+        }
+        
+        /* Small Mobile */
+        @media (max-width: 480px) {
+            .hero {
+                padding: 50px 15px;
+                min-height: 40vh;
+            }
+            
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            
+            .cta-button {
+                padding: 10px 25px;
+                font-size: 0.9rem;
+            }
+            
+            .section-title {
+                font-size: 1.6rem;
+            }
+            
+            .category-title {
+                font-size: 1.3rem;
+            }
+            
+            .menu-item-content {
+                padding: 15px;
+            }
+            
+            .menu-item h3 {
+                font-size: 1.1rem;
+            }
+            
+            .hours-card, .review-card {
+                padding: 20px;
+            }
+            
+            .contact-details li {
+                font-size: 0.9rem;
+            }
+            
+            .feature {
+                font-size: 0.8rem;
+                padding: 6px 12px;
+                margin-right: 8px;
+                margin-bottom: 8px;
+            }
+            
+            .review-images {
+                justify-content: center;
+            }
+        }
+        
+        /* Very small screens */
+        @media (max-width: 360px) {
+            .logo {
+                font-size: 1.4rem;
+            }
+            
+            .logo-subtitle {
+                font-size: 0.6rem;
+            }
+            
+            .hero h1 {
+                font-size: 1.6rem;
+            }
+            
+            .menu-grid, .gallery-grid {
+                padding: 0 5px;
+            }
+            
+            .menu-item, .gallery-item {
+                border-radius: 8px;
+            }
+        }
+        
+        /* Fix for iOS Safari */
+        @supports (-webkit-touch-callout: none) {
+            .hero {
+                background-attachment: scroll;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Image Modal -->
+    <div id="imageModal" class="modal">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="modalImage" src="" alt="Enlarged view">
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                THE MEAT <span>JOINT</span>
+                <div class="logo-subtitle">DURBAN BEACH</div>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav class="desktop-nav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#hours">Hours</a></li>
+                    <li><a href="#location">Location</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                </ul>
+            </nav>
+        </div>
+        
+        <!-- Mobile Navigation -->
+        <nav class="mobile-nav" id="mobileNav">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#hours">Hours</a></li>
+                <li><a href="#location">Location</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li style="margin-top: 30px;">
+                    <div class="social-links" style="justify-content: center;">
+                        <a href="https://m.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1>JOIN THE MEAT JOINT</h1>
+                <p>Experience delicious food with stunning ocean views at Durban's favorite beachfront restaurant. Perfect for relaxed meals, catching up with friends, or enjoying our signature cocktails.</p>
+                <a href="#menu" class="cta-button">VIEW OUR MENU</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section - Content remains the same but now responsive -->
+    <section id="menu">
+        <div class="container">
+            <h2 class="section-title">FOOD MENU</h2>
+            
+            <!-- Starters -->
+            <div class="menu-category">
+                <h3 class="category-title">STARTERS</h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Chicken Drummets">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Chicken Drummets (6) & Chips</h3>
+                            <p>Crispy chicken drummets served with golden fries</p>
+                            <div class="price">R70</div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1567620832903-9fc6debc209f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Chicken Wings">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Chicken Wings (6) & Chips</h3>
+                            <p>Juicy chicken wings with your choice of sauce and fries</p>
+                            <div class="price">R60</div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1562967914-608f82629710?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Chicken Strips">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Chicken Strips (4) & Chips</h3>
+                            <p>Tender chicken strips served with crispy fries</p>
+                            <div class="price">R50</div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Cheesy Garlic Roll">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Cheesy Garlic Roll</h3>
+                            <p>Fresh roll with melted cheese and garlic butter</p>
+                            <div class="price">R35</div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1573140247632-f8fd74997d5c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Garlic Bread">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Garlic Roll</h3>
+                            <p>Fresh roll with garlic butter</p>
+                            <div class="price">R25</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Light Side of Life -->
+            <div class="menu-category">
+                <h3 class="category-title">LIGHT SIDE OF LIFE</h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Crumbed Mushrooms">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Crumbed Mushrooms</h3>
+                            <p>Golden crumbed mushrooms with dipping sauce</p>
+                            <div class="price">R55</div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Calamari & Feta Salad">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Calamari & Feta Salad</h3>
+                            <p>Fresh calamari with feta cheese and mixed greens</p>
+                            <div class="price">R100</div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Sweet Chilli Chicken Salad">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Sweet Chilli Chicken Salad</h3>
+                            <p>Grilled chicken with sweet chilli sauce on fresh salad</p>
+                            <div class="price">R90</div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Greek Salad">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>French or Greek Salad</h3>
+                            <p>Your choice of classic French or Greek salad</p>
+                            <div class="price">R80</div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Green Salad">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Green Salad</h3>
+                            <p>Fresh mixed greens with dressing</p>
+                            <div class="price">R25</div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Chips">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Small Chips</h3>
+                            <p>Crispy golden fries</p>
+                            <div class="price">R25</div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1630383249896-424e482df921?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Large Chips">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Large Chips</h3>
+                            <p>Large portion of crispy golden fries</p>
+                            <div class="price">R35</div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1608039829572-3f778fc2fe3a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Baked Potato">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Baked Potato</h3>
+                            <p>Oven-baked potato with your choice of toppings</p>
+                            <div class="price">R25</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Sauces -->
+            <div class="menu-category">
+                <h3 class="category-title">SAUCES & EXTRAS</h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Cheese Sauce">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Cheese Sauce</h3>
+                            <p>Creamy cheese sauce for dipping</p>
+                            <div class="price">R30</div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1584990347449-a5d8b454c5e3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Garlic Sauce">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Garlic Sauce</h3>
+                            <p>Creamy garlic sauce for dipping</p>
+                            <div class="price">R25</div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1478147427282-58a87a120781?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Lemon Butter Sauce">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Lemon Butter Sauce</h3>
+                            <p>Zesty lemon butter sauce</p>
+                            <div class="price">R25</div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1609167830220-7164aa360951?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Creamy Mushroom Sauce">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Creamy Mushrooms Sauce</h3>
+                            <p>Rich and creamy mushroom sauce</p>
+                            <div class="price">R30</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section - Content remains the same -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">GALLERY</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 40px; padding: 0 15px;">Take a look at our restaurant, delicious dishes, and the stunning ocean views that make The Meat Joint the perfect dining destination.</p>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Restaurant Interior">
+                    <div class="gallery-caption">Restaurant Interior</div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Ocean View Dining">
+                    <div class="gallery-caption">Ocean View Dining</div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1432139555190-58524dae6a55?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Our Cocktails">
+                    <div class="gallery-caption">Signature Cocktails</div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Braai-style Meats">
+                    <div class="gallery-caption">Braai-style Meats</div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1578474846511-04ba529f0b88?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Sunset at The Meat Joint">
+                    <div class="gallery-caption">Sunset Views</div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1565299507177-b0ac66763828?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Delicious Desserts">
+                    <div class="gallery-caption">Dessert Selection</div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Chef's Special">
+                    <div class="gallery-caption">Chef's Special</div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Outdoor Seating">
+                    <div class="gallery-caption">Outdoor Seating Area</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hours Section - Content remains the same -->
+    <section id="hours" class="hours-section">
+        <div class="container">
+            <h2 class="section-title">OPENING HOURS</h2>
+            
+            <div class="hours-container">
+                <div class="hours-card">
+                    <h3>The Joint / The Cotton Club</h3>
+                    <ul class="hours-list">
+                        <li>
+                            <span class="day">Sunday</span>
+                            <span class="time">8 am – 2 am</span>
+                        </li>
+                        <li>
+                            <span class="day">Monday</span>
+                            <span class="time">8 am – 11 pm</span>
+                        </li>
+                        <li>
+                            <span class="day">Tuesday</span>
+                            <span class="time">8 am – 11 pm</span>
+                        </li>
+                        <li>
+                            <span class="day">Wednesday</span>
+                            <span class="time">8 am – 11 pm</span>
+                        </li>
+                        <li>
+                            <span class="day">Thursday</span>
+                            <span class="time">8 am – 2 am</span>
+                        </li>
+                        <li>
+                            <span class="day">Friday</span>
+                            <span class="time">8 am – 2 am</span>
+                        </li>
+                        <li>
+                            <span class="day">Saturday</span>
+                            <span class="time">8 am – 2 am</span>
+                        </li>
+                    </ul>
+                    
+                    <div style="margin-top: 30px; padding: 15px; background-color: #fff8e1; border-radius: 8px; border-left: 4px solid var(--secondary);">
+                        <p style="margin: 0; font-weight: 600; color: var(--primary);" id="openStatus">
+                            <i class="fas fa-clock" style="margin-right: 8px;"></i>
+                            Checking hours...
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="hours-card">
+                    <h3>Best Times to Visit</h3>
+                    <ul class="hours-list">
+                        <li>
+                            <span class="day">Breakfast</span>
+                            <span class="time">8 am – 11 am</span>
+                        </li>
+                        <li>
+                            <span class="day">Lunch</span>
+                            <span class="time">12 pm – 3 pm</span>
+                        </li>
+                        <li>
+                            <span class="day">Dinner</span>
+                            <span class="time">6 pm – 10 pm</span>
+                        </li>
+                        <li>
+                            <span class="day">Late Night</span>
+                            <span class="time">10 pm – 2 am</span>
+                        </li>
+                    </ul>
+                    
+                    <div style="margin-top: 30px;">
+                        <h4 style="color: var(--primary); margin-bottom: 15px;">Cocktail Hours</h4>
+                        <p>Enjoy our signature cocktails starting from <strong>R40</strong> during happy hour (4pm-6pm daily)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section - Content remains the same -->
+    <section id="location">
+        <div class="container">
+            <h2 class="section-title">FIND US</h2>
+            
+            <div class="location-container">
+                <div class="location-info">
+                    <h3>Visit The Meat Joint</h3>
+                    <p>Located right on Durban's famous beachfront, The Meat Joint offers stunning ocean views and a relaxed, lively atmosphere perfect for any occasion.</p>
+                    
+                    <ul class="contact-details">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>98 Marine Parade, South Beach, Durban, 4001</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>065 208 3780</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-globe"></i>
+                            <span>Menu: m.facebook.com</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-car"></i>
+                            <span>Get there: 5 mins from city center, 22 mins from airport</span>
+                        </li>
+                    </ul>
+                    
+                    <div class="parking-features">
+                        <h4 style="color: var(--primary); margin-bottom: 15px;">Parking & Features</h4>
+                        <div class="feature">Free Parking Lot</div>
+                        <div class="feature">Free Street Parking</div>
+                        <div class="feature">Wheelchair Accessible</div>
+                        <div class="feature">Ocean Views</div>
+                        <div class="feature">Outdoor Seating</div>
+                        <div class="feature">Live Music Weekends</div>
+                    </div>
+                </div>
+                
+                <div class="map-placeholder">
+                    <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Durban Beachfront Location">
+                    <div class="map-overlay">
+                        <h3 style="margin: 0; font-size: 1.2rem;">98 Marine Parade, South Beach</h3>
+                        <p style="margin: 5px 0 0;">Durban, 4001</p>
+                        <a href="https://maps.google.com/?q=98+Marine+Parade,+South+Beach,+Durban,+4001" target="_blank" style="color: var(--secondary); text-decoration: none; font-weight: 600; display: inline-block; margin-top: 10px;">
+                            <i class="fas fa-directions" style="margin-right: 8px;"></i> Get Directions
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section - Content remains the same -->
+    <section id="reviews" class="reviews-section">
+        <div class="container">
+            <h2 class="section-title">CUSTOMER REVIEWS</h2>
+            
+            <div class="review-card">
+                <div class="review-header">
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Neo Rampeta">
+                        </div>
+                        <div class="reviewer-info">
+                            <h4>Neo Rampeta</h4>
+                            <p>Local Guide · 132 reviews · 644 photos</p>
+                            <p>Visited 3 weeks ago</p>
+                        </div>
+                    </div>
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                
+                <div class="review-content">
+                    <p><strong>The Meat Joint in Durban Beach is an absolute gem! 🌊</strong> I recently visited and was blown away by the stunning ocean views and delicious food. The staff were super friendly and attentive, making sure I had everything I needed. I loved the laid-back vibe, perfect for a relaxing day out or catching up with friends.</p>
+                    
+                    <p>The menu did not disappoint, with tasty options like braai-style meat and local sides. I had the chicken wings, and they were sensational! 😋 The cocktails were also a hit, with affordable prices starting at R40.</p>
+                    
+                    <p>What really stood out was the atmosphere - a perfect blend of good music, good people, and a relaxed yet lively vibe. Whether you're there for breakfast, lunch, or dinner, The Meat Joint ticks all the boxes. Plus, it's wheelchair accessible and has great views from different seating areas.</p>
+                    
+                    <div class="review-images">
+                        <div class="review-img">
+                            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Ocean View">
+                        </div>
+                        <div class="review-img">
+                            <img src="https://images.unsplash.com/photo-1567620832903-9fc6debc209f?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Chicken Wings">
+                        </div>
+                        <div class="review-img">
+                            <img src="https://images.unsplash.com/photo-1432139555190-58524dae6a55?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Cocktails">
+                        </div>
+                    </div>
+                    
+                    <div class="review-tags">
+                        <div class="tag">Food: 5/5</div>
+                        <div class="tag">Service: 5/5</div>
+                        <div class="tag">Atmosphere: 5/5</div>
+                        <div class="tag">Moderate noise</div>
+                        <div class="tag">No wait</div>
+                        <div class="tag">Plenty of parking</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="review-card">
+                <div class="review-header">
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Sarah Johnson">
+                        </div>
+                        <div class="reviewer-info">
+                            <h4>Sarah Johnson</h4>
+                            <p>Regular Visitor · 24 reviews</p>
+                            <p>Visited 1 month ago</p>
+                        </div>
+                    </div>
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                
+                <div class="review-content">
+                    <p><strong>Fantastic beachfront spot!</strong> The Meat Joint has become my go-to place for Sunday lunches. The view is unbeatable, and the food is consistently excellent. I highly recommend the Calamari & Feta Salad - it's fresh and flavorful.</p>
+                    
+                    <p>The staff remembers regulars and always makes you feel welcome. Prices are very reasonable for the quality and location. I'll definitely be back!</p>
+                    
+                    <div class="review-images">
+                        <div class="review-img">
+                            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Calamari Salad">
+                        </div>
+                        <div class="review-img">
+                            <img src="https://images.unsplash.com/photo-1578474846511-04ba529f0b88?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Sunset View">
+                        </div>
+                    </div>
+                    
+                    <div class="review-tags">
+                        <div class="tag">Great value</div>
+                        <div class="tag">Friendly staff</div>
+                        <div class="tag">Amazing views</div>
+                        <div class="tag">Regular visitor</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="review-card">
+                <div class="review-header">
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="David Miller">
+                        </div>
+                        <div class="reviewer-info">
+                            <h4>David Miller</h4>
+                            <p>First-time visitor · 8 reviews</p>
+                            <p>Visited 2 weeks ago</p>
+                        </div>
+                    </div>
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+                
+                <div class="review-content">
+                    <p><strong>Perfect spot for sunset cocktails!</strong> We visited The Meat Joint for late afternoon drinks and stayed for dinner. The location right on the beach is incredible, especially at sunset. The cocktail menu has great options at very reasonable prices.</p>
+                    
+                    <p>The chicken drummets were crispy and delicious, and the large chips portion is generous enough to share. The atmosphere is lively but not too loud - perfect for conversations. We'll definitely be back with friends!</p>
+                    
+                    <div class="review-images">
+                        <div class="review-img">
+                            <img src="https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Chicken Drummets">
+                        </div>
+                        <div class="review-img">
+                            <img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Outdoor Seating">
+                        </div>
+                    </div>
+                    
+                    <div class="review-tags">
+                        <div class="tag">Great cocktails</div>
+                        <div class="tag">Sunset views</div>
+                        <div class="tag">Generous portions</div>
+                        <div class="tag">First-time visitor</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-column">
+                    <h3>THE MEAT JOINT</h3>
+                    <p>Durban's favorite beachfront restaurant offering delicious food, signature cocktails, and stunning ocean views in a relaxed, lively atmosphere.</p>
+                    <div class="social-links">
+                        <a href="https://m.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>QUICK LINKS</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#hours">Hours</a></li>
+                        <li><a href="#location">Location</a></li>
+                        <li><a href="#reviews">Reviews</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>CONTACT INFO</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt" style="margin-right: 10px;"></i> 98 Marine Parade, South Beach, Durban</li>
+                        <li><i class="fas fa-phone" style="margin-right: 10px;"></i> 065 208 3780</li>
+                        <li><i class="fas fa-envelope" style="margin-right: 10px;"></i> info@themeatjoint.co.za</li>
+                        <li><i class="fas fa-clock" style="margin-right: 10px;"></i> Open daily from 8am</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>FEATURES</h3>
+                    <ul>
+                        <li><i class="fas fa-wheelchair" style="margin-right: 10px;"></i> Wheelchair Accessible</li>
+                        <li><i class="fas fa-car" style="margin-right: 10px;"></i> Free Parking Available</li>
+                        <li><i class="fas fa-umbrella-beach" style="margin-right: 10px;"></i> Ocean View Seating</li>
+                        <li><i class="fas fa-cocktail" style="margin-right: 10px;"></i> Cocktails from R40</li>
+                        <li><i class="fas fa-music" style="margin-right: 10px;"></i> Live Music Weekends</li>
+                        <li><i class="fas fa-wifi" style="margin-right: 10px;"></i> Free WiFi</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 The Meat Joint. All rights reserved. | Designed for Durban Beach</p>
+                <p style="margin-top: 5px;">Prices subject to change. Menu items may vary. Images are for illustration purposes.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle - FIXED
+        document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+            const mobileNav = document.getElementById('mobileNav');
+            const isActive = mobileNav.classList.contains('active');
+            
+            // Toggle mobile nav
+            mobileNav.classList.toggle('active');
+            
+            // Change icon
+            const icon = this.querySelector('i');
+            if (isActive) {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+                document.body.style.overflow = 'auto'; // Enable scrolling
+            } else {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+                document.body.style.overflow = 'hidden'; // Prevent scrolling when menu is open
+            }
+        });
+        
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('#mobileNav a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('mobileNav').classList.remove('active');
+                document.getElementById('mobileMenuBtn').querySelector('i').classList.remove('fa-times');
+                document.getElementById('mobileMenuBtn').querySelector('i').classList.add('fa-bars');
+                document.body.style.overflow = 'auto'; // Re-enable scrolling
+            });
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    // Close mobile menu if open
+                    const mobileNav = document.getElementById('mobileNav');
+                    if(mobileNav.classList.contains('active')) {
+                        mobileNav.classList.remove('active');
+                        document.getElementById('mobileMenuBtn').querySelector('i').classList.remove('fa-times');
+                        document.getElementById('mobileMenuBtn').querySelector('i').classList.add('fa-bars');
+                        document.body.style.overflow = 'auto';
+                    }
+                    
+                    // Smooth scroll to target
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Image modal functionality
+        const modal = document.getElementById('imageModal');
+        const modalImg = document.getElementById('modalImage');
+        const closeModal = document.querySelector('.close-modal');
+        
+        // Open modal when clicking on gallery or review images
+        document.querySelectorAll('.gallery-item img, .review-img img, .menu-item-img img').forEach(img => {
+            img.addEventListener('click', function() {
+                modal.style.display = 'flex';
+                modalImg.src = this.src;
+                document.body.style.overflow = 'hidden'; // Prevent scrolling when modal is open
+            });
+        });
+        
+        // Close modal
+        closeModal.addEventListener('click', function() {
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto'; // Re-enable scrolling
+        });
+        
+        // Close modal when clicking outside the image
+        modal.addEventListener('click', function(e) {
+            if (e.target === modal) {
+                modal.style.display = 'none';
+                document.body.style.overflow = 'auto'; // Re-enable scrolling
+            }
+        });
+        
+        // Add current time to hours section
+        function updateCurrentTime() {
+            const now = new Date();
+            const day = now.getDay();
+            const hours = now.getHours();
+            const minutes = now.getMinutes().toString().padStart(2, '0');
+            
+            const days = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+            const currentDay = days[day];
+            
+            // Update "Open now" status
+            const openStatus = document.getElementById('openStatus');
+            if(openStatus) {
+                // Sunday: 8am-2am (which is technically Monday 2am)
+                // Monday-Wednesday: 8am-11pm
+                // Thursday-Saturday: 8am-2am
+                
+                let isOpen = false;
+                
+                if (day === 0) { // Sunday
+                    isOpen = hours >= 8 || hours < 2; // Open from 8am to 2am Monday
+                } else if (day >= 1 && day <= 3) { // Monday-Wednesday
+                    isOpen = hours >= 8 && hours < 23;
+                } else if (day >= 4 && day <= 6) { // Thursday-Saturday
+                    isOpen = hours >= 8 || hours < 2; // Open from 8am to 2am next day
+                }
+                
+                if(isOpen) {
+                    openStatus.innerHTML = '<i class="fas fa-clock" style="margin-right: 8px;"></i> Open now · Closes 2 am';
+                    openStatus.style.color = 'var(--primary)';
+                } else {
+                    openStatus.innerHTML = '<i class="fas fa-clock" style="margin-right: 8px;"></i> Closed now · Opens 8am';
+                    openStatus.style.color = '#666';
+                }
+            }
+        }
+        
+        // Call once on load
+        updateCurrentTime();
+        
+        // Update time every minute
+        setInterval(updateCurrentTime, 60000);
+        
+        // Add animation to menu items on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+        
+        // Observe menu items for animation
+        document.querySelectorAll('.menu-item').forEach(item => {
+            item.style.opacity = '0';
+            item.style.transform = 'translateY(20px)';
+            item.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+            observer.observe(item);
+        });
+        
+        // Observe gallery items for animation
+        document.querySelectorAll('.gallery-item').forEach(item => {
+            item.style.opacity = '0';
+            item.style.transform = 'translateY(20px)';
+            item.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+            observer.observe(item);
+        });
+        
+        // Observe review cards for animation
+        document.querySelectorAll('.review-card').forEach(item => {
+            item.style.opacity = '0';
+            item.style.transform = 'translateY(20px)';
+            item.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+            observer.observe(item);
+        });
+        
+        // Fix for iOS Safari viewport height
+        function setVH() {
+            let vh = window.innerHeight * 0.01;
+            document.documentElement.style.setProperty('--vh', `${vh}px`);
+        }
+        
+        setVH();
+        window.addEventListener('resize', setVH);
+        window.addEventListener('orientationchange', setVH);
+        
+        // Prevent horizontal scrolling
+        window.addEventListener('scroll', function() {
+            if (window.scrollX !== 0) {
+                window.scrollTo(0, window.scrollY);
+            }
+        });
+    </script>
+</body>
+</html>
